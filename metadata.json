@@ -1,0 +1,5 @@
+{
+  "name": "Gestión Integral de Riesgos (GIR)",
+  "description": "Una aplicación web integral para identificar, evaluar y gestionar los riesgos empresariales. Cuenta con un cuestionario inteligente, un generador de riesgos impulsado por IA y un panel dinámico para visualizar datos de riesgo.",
+  "requestFramePermissions": []
+}
